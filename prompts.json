@@ -1,0 +1,22 @@
+[
+  {
+    "title": "WhatsApp Kanal Postu",
+    "category": "WhatsApp",
+    "prompt": "Aşağıdaki konu hakkında kısa, emojili ve dikkat çekici bir WhatsApp kanal paylaşımı hazırla. Konu: [KONU]"
+  },
+  {
+    "title": "AI Araç Tanıtımı",
+    "category": "WhatsApp",
+    "prompt": "Bir yapay zekâ aracını tanıt. Nedir, ne işe yarar, ücretsiz mi ve kimler kullanmalı? Araç: [ARAÇ]"
+  },
+  {
+    "title": "YouTube Video Fikri",
+    "category": "Video",
+    "prompt": "Aşağıdaki konu için 10 kısa YouTube Shorts fikri üret. Konu: [KONU]"
+  },
+  {
+    "title": "Instagram Açıklaması",
+    "category": "Sosyal Medya",
+    "prompt": "Aşağıdaki gönderi için dikkat çekici bir Instagram açıklaması yaz. Konu: [KONU]"
+  }
+]
